@@ -1,0 +1,15 @@
+<!-- Copyright 2025 OpenSynergy Indonesia
+     Copyright 2025 PT. Simetri Sinergi Indonesia
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <data noupdate="0">
+        <record id="employee_learning_journal_workflow" model="ir.module.category">
+            <field name="name">Employee Learning Journal</field>
+            <field name="parent_id" ref="ssi_hr.human_resource_module_category" />
+        </record>
+        <record id="employee_learning_journal_data_ownership" model="ir.module.category">
+            <field name="name">Employee Learning Journal</field>
+            <field name="parent_id" ref="ssi_hr.human_resource_data_module_category" />
+        </record>
+    </data>
+</odoo>

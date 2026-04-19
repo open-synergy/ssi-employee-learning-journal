@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2025 OpenSynergy Indonesia
+     Copyright 2025 PT. Simetri Sinergi Indonesia
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+<data>
+
+<menuitem
+    id="menu_employee_learning_journal_root"
+    name="Learning Journal"
+    parent="ssi_hr.hr_career_management_menu"
+    sequence="30"
+/>
+
+<menuitem
+    id="menu_employee_learning_journal_config"
+    name="Learning Journal"
+    parent="ssi_hr.menu_career_configuration"
+    sequence="30"
+/>
+
+</data>
+</odoo>

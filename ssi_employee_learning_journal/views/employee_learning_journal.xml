@@ -1,0 +1,100 @@
+<!-- Copyright 2025 OpenSynergy Indonesia
+     Copyright 2025 PT. Simetri Sinergi Indonesia
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <data>
+        <!-- Search View -->
+        <record id="employee_learning_journal_view_search" model="ir.ui.view">
+            <field name="name">employee_learning_journal - search</field>
+            <field name="model">employee_learning_journal</field>
+            <field name="inherit_id" ref="ssi_transaction_mixin.mixin_transaction_view_search"/>
+            <field name="mode">primary</field>
+            <field name="arch" type="xml">
+                <data>
+                    <xpath expr="//field[@name='user_id']" position="after">
+                        <field name="date"/>
+                    </xpath>
+                    <xpath expr="//filter[@name='grp_state']" position="after">
+                        <filter
+                            name="grp_date"
+                            string="Date"
+                            context="{'group_by':'date'}"
+                        />
+                    </xpath>
+                </data>
+            </field>
+        </record>
+
+        <!-- Tree View -->
+        <record id="employee_learning_journal_view_tree" model="ir.ui.view">
+            <field name="name">employee_learning_journal - tree</field>
+            <field name="model">employee_learning_journal</field>
+            <field name="inherit_id" ref="ssi_transaction_mixin.mixin_transaction_view_tree"/>
+            <field name="mode">primary</field>
+            <field name="arch" type="xml">
+                <data>
+                    <xpath expr="//field[@name='company_id']" position="after">
+                        <field name="date"/>
+                    </xpath>
+                </data>
+            </field>
+        </record>
+
+        <!-- Form View -->
+        <record id="employee_learning_journal_view_form" model="ir.ui.view">
+            <field name="name">employee_learning_journal - form</field>
+            <field name="model">employee_learning_journal</field>
+            <field name="inherit_id" ref="ssi_transaction_mixin.mixin_transaction_view_form"/>
+            <field name="mode">primary</field>
+            <field name="arch" type="xml">
+                <data>
+                    <xpath expr="//group[@name='header_right']" position="inside">
+                        <field name="date"/>
+                    </xpath>
+                    <xpath expr="//page[1]" position="before">
+                        <page name="detail" string="Details">
+                            <group name="detail_1" colspan="4" col="2">
+                                <field name="purpose" widget="html"/>
+                                <field
+                                    name="result"
+                                    widget="html"
+                                    attrs="{
+                                        'readonly': [('state', 'not in', ['open'])],
+                                        'required': [('state', '=', 'open')]
+                                    }"
+                                />
+                            </group>
+                        </page>
+                        <page name="material" string="Materials">
+                            <field name="material_ids">
+                                <tree editable="bottom">
+                                    <field name="template_id"/>
+                                    <field name="name"/>
+                                    <field name="url"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </xpath>
+                </data>
+            </field>
+        </record>
+
+        <!-- Window Action -->
+        <record id="employee_learning_journal_action" model="ir.actions.act_window">
+            <field name="name">Employee Learning Journals</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">employee_learning_journal</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <!-- Menu -->
+        <menuitem
+            id="employee_learning_journal_menu"
+            name="Learning Journals"
+            action="employee_learning_journal_action"
+            groups="employee_learning_journal_viewer_group"
+            parent="menu_employee_learning_journal_root"
+            sequence="10"
+        />
+    </data>
+</odoo>
