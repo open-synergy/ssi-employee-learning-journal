@@ -13,7 +13,6 @@ scenarios:
         action: "create"
         model: "employee_learning_journal"
         save_as: "record"
-        as_user: "base.user_admin"
         values:
           date: "2026-01-01"
           purpose: "<p>Test learning journal purpose</p>"
@@ -72,7 +71,6 @@ scenarios:
         action: "create"
         model: "employee_learning_journal"
         save_as: "record"
-        as_user: "base.user_admin"
         values:
           date: "2026-01-01"
           purpose: "<p>Test learning journal purpose</p>"
