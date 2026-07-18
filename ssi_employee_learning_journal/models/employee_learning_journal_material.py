@@ -37,4 +37,4 @@ class EmployeeLearningJournalMaterial(models.Model):
     def _onchange_template_id(self):
         if self.template_id:
             self.name = self.template_id.name
-            self.url = self.template_id.url    
+            self.url = self.template_id.url
