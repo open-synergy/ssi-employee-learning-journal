@@ -7,10 +7,13 @@
         <record id="employee_learning_material_template_view_search" model="ir.ui.view">
             <field name="name">employee_learning_material_template - search</field>
             <field name="model">employee_learning_material_template</field>
-            <field name="inherit_id" ref="ssi_master_data_mixin.mixin_master_data_view_search"/>
+            <field
+                name="inherit_id"
+                ref="ssi_master_data_mixin.mixin_master_data_view_search"
+            />
             <field name="mode">primary</field>
             <field name="arch" type="xml">
-                <data/>
+                <data />
             </field>
         </record>
 
@@ -18,12 +21,15 @@
         <record id="employee_learning_material_template_view_tree" model="ir.ui.view">
             <field name="name">employee_learning_material_template - tree</field>
             <field name="model">employee_learning_material_template</field>
-            <field name="inherit_id" ref="ssi_master_data_mixin.mixin_master_data_view_tree"/>
+            <field
+                name="inherit_id"
+                ref="ssi_master_data_mixin.mixin_master_data_view_tree"
+            />
             <field name="mode">primary</field>
             <field name="arch" type="xml">
                 <data>
                     <xpath expr="//field[@name='name']" position="after">
-                        <field name="url"/>
+                        <field name="url" />
                     </xpath>
                 </data>
             </field>
@@ -33,19 +39,25 @@
         <record id="employee_learning_material_template_view_form" model="ir.ui.view">
             <field name="name">employee_learning_material_template - form</field>
             <field name="model">employee_learning_material_template</field>
-            <field name="inherit_id" ref="ssi_master_data_mixin.mixin_master_data_view_form"/>
+            <field
+                name="inherit_id"
+                ref="ssi_master_data_mixin.mixin_master_data_view_form"
+            />
             <field name="mode">primary</field>
             <field name="arch" type="xml">
                 <data>
                     <xpath expr="//field[@name='active']" position="after">
-                        <field name="url"/>
+                        <field name="url" />
                     </xpath>
                 </data>
             </field>
         </record>
 
         <!-- Window Action -->
-        <record id="employee_learning_material_template_action" model="ir.actions.act_window">
+        <record
+            id="employee_learning_material_template_action"
+            model="ir.actions.act_window"
+        >
             <field name="name">Employee Learning Material Templates</field>
             <field name="type">ir.actions.act_window</field>
             <field name="res_model">employee_learning_material_template</field>

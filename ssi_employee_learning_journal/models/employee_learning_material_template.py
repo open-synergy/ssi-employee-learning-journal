@@ -10,9 +10,9 @@ class EmployeeLearningMaterialTemplate(models.Model):
     _description = "Employee Learning Material Template"
     _inherit = [
         "mixin.master_data",
-        ]
+    ]
 
     url = fields.Char(
         string="URL",
         help="URL of the learning material template.",
-    )    
+    )

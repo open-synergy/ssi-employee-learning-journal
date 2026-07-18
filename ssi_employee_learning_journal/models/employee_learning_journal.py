@@ -2,9 +2,9 @@
 # Copyright 2025 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
+
 from odoo.addons.ssi_decorator import ssi_decorator
-from odoo.exceptions import UserError
 
 
 class EmployeeLearningJournal(models.Model):
@@ -15,20 +15,20 @@ class EmployeeLearningJournal(models.Model):
         "mixin.transaction_done",
         "mixin.transaction_confirm",
         "mixin.transaction_open",
-        "mixin.employee_document",  
-        "mixin.many2one_configurator",     
-        ]
+        "mixin.employee_document",
+        "mixin.many2one_configurator",
+    ]
 
     # Multiple Approval Attribute
     _approval_from_state = "open"
     _approval_to_state = "done"
     _approval_state = "confirm"
-    _after_approved_method = "action_done"  
+    _after_approved_method = "action_done"
 
     # Attributes related to add element on view automatically
     _automatically_insert_view_element = True
     _automatically_insert_done_policy_fields = False
-    _automatically_insert_done_button = False   
+    _automatically_insert_done_button = False
 
     _statusbar_visible_label = "draft,open,confirm"
     _policy_field_order = [
@@ -62,7 +62,7 @@ class EmployeeLearningJournal(models.Model):
     ]
 
     # Sequence attribute
-    _create_sequence_state = "done"           
+    _create_sequence_state = "done"
 
     date = fields.Date(
         string="Date",
@@ -108,7 +108,6 @@ class EmployeeLearningJournal(models.Model):
         help="Result / outcome of this learning activity.",
     )
 
-
     @api.model
     def _get_policy_field(self):
         res = super(EmployeeLearningJournal, self)._get_policy_field()
@@ -130,4 +129,4 @@ class EmployeeLearningJournal(models.Model):
     def _insert_form_element(self, view_arch):
         if self._automatically_insert_view_element:
             view_arch = self._reconfigure_statusbar_visible(view_arch)
-        return view_arch    
+        return view_arch

@@ -6,18 +6,18 @@
 <data>
 
 <menuitem
-    id="menu_employee_learning_journal_root"
-    name="Learning Journal"
-    parent="ssi_hr.hr_career_management_menu"
-    sequence="30"
-/>
+            id="menu_employee_learning_journal_root"
+            name="Learning Journal"
+            parent="ssi_hr.hr_career_management_menu"
+            sequence="30"
+        />
 
 <menuitem
-    id="menu_employee_learning_journal_config"
-    name="Learning Journal"
-    parent="ssi_hr.menu_career_configuration"
-    sequence="30"
-/>
+            id="menu_employee_learning_journal_config"
+            name="Learning Journal"
+            parent="ssi_hr.menu_career_configuration"
+            sequence="30"
+        />
 
 </data>
 </odoo>

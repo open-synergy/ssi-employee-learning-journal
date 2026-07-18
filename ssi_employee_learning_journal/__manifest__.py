@@ -37,7 +37,6 @@
         "views/employee_learning_material_template.xml",
         "views/employee_learning_journal.xml",
     ],
-    "demo": [
-    ],
+    "demo": [],
     "application": False,
 }

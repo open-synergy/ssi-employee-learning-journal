@@ -3,10 +3,7 @@
      Copyright 2022 PT. Simetri Sinergi Indonesia
      License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
 <odoo>
-<record
-        id="policy_template_employee_learning_journal"
-        model="policy.template"
-    >
+<record id="policy_template_employee_learning_journal" model="policy.template">
     <field name="name">Standard</field>
     <field name="model_id" ref="model_employee_learning_journal" />
     <field
@@ -22,10 +19,7 @@
         id="policy_template_employee_learning_journal_open"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','open_ok')]"
@@ -49,10 +43,7 @@
         id="policy_template_employee_learning_journal_confirm"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','confirm_ok')]"
@@ -76,10 +67,7 @@
         id="policy_template_employee_learning_journal_reject"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','reject_ok')]"
@@ -101,10 +89,7 @@ if env.user.id in document.active_approver_user_ids.ids:
         id="policy_template_employee_learning_journal_approve"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','approve_ok')]"
@@ -126,10 +111,7 @@ if env.user.id in document.active_approver_user_ids.ids:
         id="policy_template_employee_learning_journal_cancel"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','cancel_ok')]"
@@ -154,10 +136,7 @@ if env.user.id in document.active_approver_user_ids.ids:
         id="policy_template_employee_learning_journal_restart"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','restart_ok')]"
@@ -183,10 +162,7 @@ if env.user.id in document.active_approver_user_ids.ids:
         id="policy_template_employee_learning_journal_manual_number"
         model="policy.template_detail"
     >
-    <field
-            name="template_id"
-            ref="policy_template_employee_learning_journal"
-        />
+    <field name="template_id" ref="policy_template_employee_learning_journal" />
     <field
             name="field_id"
             search="[('model_id.model','=','employee_learning_journal'),('name','=','manual_number_ok')]"
