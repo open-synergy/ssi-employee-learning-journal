@@ -14,7 +14,11 @@
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[ssi_employee_learning_journal](ssi_employee_learning_journal/) | 14.0.1.0.0 |  | Employee Learning Journal
 
 [//]: # (end addons)
 
